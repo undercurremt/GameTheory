@@ -120,6 +120,6 @@
 - Harsanyi, J. C., & Selten, R. (1988). *A General Theory of Equilibrium Selection in Games*. MIT Press.
 - Wilson, R. (1971). Computing Equilibria of N-Person Games. *SIAM Journal on Applied Mathematics*, 21(1), 80–87. https://doi.org/10.1137/0121011
 - Selten, R. (1975). Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games. *International Journal of Game Theory*, 4(1), 25–55. https://doi.org/10.1007/BF01766400
-- Cusumano, M. A., Mylonadis, Y., & Rosenbloom, R. S. (1992). Strategic Maneuvering and Mass-Market Dynamics: The Triumph of VHS over Beta. *Business History Review*, 66(1), 51–94. https://doi.org/10.2307/3117053
+- Cusumano, M. A., Mylonadis, Y., & Rosenbloom, R. S. (1992). Strategic Maneuvering and Mass-Market Dynamics: The Triumph of VHS over Beta. *Business History Review*, 66(1), 51–94.
 - Toshiba Corporation (2008, 19 февруари). Toshiba Announces Discontinuation of HD DVD Businesses [прессъобщение].
 - Directive (EU) 2022/2380 of the European Parliament and of the Council of 23 November 2022 amending Directive 2014/53/EU (common charger). *Official Journal of the European Union*, L 315, 7.12.2022, 30–43. http://data.europa.eu/eli/dir/2022/2380/oj
