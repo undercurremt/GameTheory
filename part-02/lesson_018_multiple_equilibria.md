@@ -48,7 +48,7 @@
 
 Понякога някое равновесие изглежда изкуствено. В Lesson 014 видяхме абстрактна игра, в която Бета има слабо доминирана стратегия „дясно“, а клетката „долу, дясно“ все пак е равновесие. Срещу „долу“ Бета получава 0 и в двете колони и няма какво да спечели от промяна. Но ако има и най-малък шанс Алфа да изиграе „горе“, „дясно“ е строго по-лошо. Такива равновесия оцеляват, само ако играчите са абсолютно сигурни в поведението на другия.
 
-Затова теорията предлага **усъвършенствания** на равновесието (equilibrium refinements) — допълнителни изисквания, които отсяват неубедителните равновесия. Например „равновесие с трепереща ръка“ (trembling-hand perfect equilibrium, Selten, 1975) изисква стратегиите да остават най-добри отговори дори ако другите правят малки случайни грешки; то изхвърля „долу, дясно“ горе. Най-важното за последователните игри е равновесието в подигрите (Lesson 032), което изхвърля равновесия, поддържани от недостоверни заплахи. Усъвършенстванията намаляват броя на равновесията, но рядко го свеждат до едно.
+Затова теорията предлага **усъвършенствания** на равновесието (equilibrium refinements) — допълнителни изисквания, които отсяват неубедителните равновесия. Например „равновесие с трепереща ръка“ (trembling-hand perfect equilibrium, Selten, 1975) изисква стратегиите да остават най-добри отговори дори ако другите правят малки случайни грешки; то изхвърля „долу, дясно“ (а в тази игра и „горе, ляво“, защото и „горе“ е слабо доминирана; оцелява само „долу, ляво“). Най-важното за последователните игри е равновесието в подигрите (Lesson 032), което изхвърля равновесия, поддържани от недостоверни заплахи. Усъвършенстванията намаляват броя на равновесията, но рядко го свеждат до едно.
 
 <details>
 <summary><b>За желаещите:</b> защо равновесията обикновено са нечетен брой</summary>
@@ -80,7 +80,7 @@
 <details>
 <summary><b>2.</b> В смесеното равновесие колко често стандартите не съвпадат и защо това е лошо и за двете фирми?</summary>
 
-В \(\tfrac{11}{21}\), тоест около 52% от случаите. Затова очакваните им печалби (\(\tfrac43\) и \(\tfrac{12}{7}\)) са по-ниски от по-лошото за всяка чисто равновесие.
+В \(\tfrac{11}{21}\), тоест около 52% от случаите. Затова очакваните им печалби (\(\tfrac43\) и \(\tfrac{12}{7}\)) са по-ниски от по-лошото за всяка от тях чисто равновесие.
 
 </details>
 
@@ -120,4 +120,6 @@
 - Harsanyi, J. C., & Selten, R. (1988). *A General Theory of Equilibrium Selection in Games*. MIT Press.
 - Wilson, R. (1971). Computing Equilibria of N-Person Games. *SIAM Journal on Applied Mathematics*, 21(1), 80–87. https://doi.org/10.1137/0121011
 - Selten, R. (1975). Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games. *International Journal of Game Theory*, 4(1), 25–55. https://doi.org/10.1007/BF01766400
-- Directive (EU) 2022/2380 of the European Parliament and of the Council of 23 November 2022 amending Directive 2014/53/EU (common charger). *Official Journal of the European Union*, L 315, 7.12.2022, 30–40. http://data.europa.eu/eli/dir/2022/2380/oj
+- Cusumano, M. A., Mylonadis, Y., & Rosenbloom, R. S. (1992). Strategic Maneuvering and Mass-Market Dynamics: The Triumph of VHS over Beta. *Business History Review*, 66(1), 51–94. https://doi.org/10.2307/3117053
+- Toshiba Corporation (2008, 19 февруари). Toshiba Announces Discontinuation of HD DVD Businesses [прессъобщение].
+- Directive (EU) 2022/2380 of the European Parliament and of the Council of 23 November 2022 amending Directive 2014/53/EU (common charger). *Official Journal of the European Union*, L 315, 7.12.2022, 30–43. http://data.europa.eu/eli/dir/2022/2380/oj
