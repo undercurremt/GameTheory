@@ -35,7 +35,26 @@ Intro paragraph: what we know from the previous lesson, what this one adds.
 ## Rules
 
 - **Fewer headings.** 6–9 `##` sections; `###` only when a section has two clearly separate parts. Prose, not fragments.
-- **Order: example → intuition → formula.** Open with a running example (named people: Ана, Борис, …) and reuse it later in the lesson.
+- **Order: example → intuition → formula.** Open with a running example and reuse it later in the lesson.
+- **Examples are serious and strategic** (author's request, Dec 2026): business and competition (prices, market entry,
+  standards, capacity, auctions, cartels) and negotiations and corporate decisions (suppliers, contracts, budgets,
+  partnerships, internal politics). Players are firms with plain names (Алфа, Бета, Гама) or roles (доставчик,
+  купувач, регулатор, борд). **No household or leisure scenes** — no flatmates, chores, dinners, cinema, dates.
+  Classic abstract games (Matching Pennies, горе/долу) are fine when the point is the structure itself.
+  Real cases are welcome when accurate, dated and sourced.
+- **Tables: only payoff matrices, and only when the argument needs the numbers** (usually one, at most two per lesson).
+  No comparison, summary or single-player tables — use prose or a short list instead.
+  Every cell names who gets what, so the reader never has to remember which number is whose:
+
+  ```markdown
+  |  | **Бета: висока** | **Бета: ниска** |
+  |---|---|---|
+  | **Алфа: висока** | Алфа 4 · Бета 4 | Алфа 1 · Бета 5 |
+  | **Алфа: ниска** | Алфа 5 · Бета 1 | Алфа 2 · Бета 2 |
+  ```
+
+  Right after the matrix, walk through it in prose: what the rows and columns are, then the cells the argument uses,
+  one at a time. State the unit (печалба в милиони евро, or оценки when they are not money).
 - **Math:** main text uses the simplest form (two players, explained symbols). General/heavy notation goes into
   `<details><summary><b>За желаещите:</b> …</summary> … </details>` with blank lines inside the block.
 - **Caveats once.** No per-lesson "Стандарт на четене" block or status footer — the reading note lives on the homepage.
