@@ -9,7 +9,7 @@
 
 **Core concept:** Разпознаване и описване на стратегически ситуации
 
-**Guiding question:** Как разпознаваме стратегическо взаимодействие в ежедневието и как го описваме систематично?
+**Guiding question:** Как разпознаваме стратегическо взаимодействие в работата и в живота и как го описваме систематично?
 
 **Prerequisites:** [002](/part-01/lesson_002_strategic_interaction_and_interdependence.md)–[011](/part-01/lesson_011_models_assumptions_and_explanation.md), [017](/part-02/lesson_017_nash_equilibrium.md)
 
