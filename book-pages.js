@@ -353,15 +353,15 @@ window.BOOK_PAGES = [
   "label": "088 Conflict De-escalation and Repair"
  },
  {
-  "file": "part-08/lesson_089_networks_and_social_interdependence.md",
-  "label": "089 Networks and Social Interdependence"
+  "file": "part-08/lesson_092_networks_and_social_interdependence.md",
+  "label": "092 Networks and Social Interdependence"
  },
  {
-  "file": "part-08/lesson_090_ethics_and_limits_of_strategic_thinking.md",
-  "label": "090 Ethics and Limits of Strategic Thinking"
+  "file": "part-08/lesson_093_ethics_and_limits_of_strategic_thinking.md",
+  "label": "093 Ethics and Limits of Strategic Thinking"
  },
  {
-  "file": "part-08/lesson_091_integrated_strategic_analysis.md",
-  "label": "091 Integrated Strategic Analysis"
+  "file": "part-08/lesson_094_integrated_strategic_analysis.md",
+  "label": "094 Integrated Strategic Analysis"
  }
 ];

@@ -15,7 +15,7 @@ Lessons the author sends are filed as they are; never edit lesson text unless ex
    https://undercurremt.github.io/GameTheory/#/part-PP/lesson_NNN_<title_slug>
 
 ## Rules
-- `curriculum.yaml` is the source of truth: Game Theory Master Curriculum v2.0 — 8 parts, 91 lessons (001–091)
+- `curriculum.yaml` is the source of truth: Game Theory Master Curriculum v2.1 — 8 parts, 94 lessons (001–094)
   with core concept, guiding question, prerequisites and related lessons. `v1` lists the v1.0 lessons each one
   was built from (v1.0 had 101 lessons; see git history before the v2 restructure).
 - Lesson format and writing rules: `STYLE.md`. New and rewritten lessons are fact-checked by an independent

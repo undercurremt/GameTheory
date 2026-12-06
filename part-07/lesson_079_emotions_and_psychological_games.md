@@ -2,7 +2,7 @@
 
 **Основна концепция:** Емоции и психологически игри  
 **Предпоставки:** Lessons 007 — Knowledge, Beliefs and Expectations, 050 — Bayesian Updating, 077 — Social Preferences, Fairness and Inequity Aversion  
-**Напречни връзки:** Lessons 068, 090
+**Напречни връзки:** Lessons 068, 093
 
 ---
 

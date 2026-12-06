@@ -2,7 +2,7 @@
 
 **Основна концепция:** Допускания и ограничения  
 **Предпоставки:** Lessons 002 — Strategic Interaction and Interdependence, 004 — Outcomes and Preferences, 006 — Rationality, 009 — Rules and Game Structure, 010 — Classification of Games  
-**Напречни връзки:** Lessons 071, 084, 090
+**Напречни връзки:** Lessons 071, 084, 093
 
 ---
 

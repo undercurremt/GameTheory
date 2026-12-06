@@ -2,7 +2,7 @@
 
 **Основна концепция:** Норми и културна еволюция  
 **Предпоставки:** Lessons 020 — Coordination Games, 070 — Institutions and Enforcement, 076 — Learning in Games, 080 — Evolutionary Game Theory  
-**Напречни връзки:** Lessons 047, 089
+**Напречни връзки:** Lessons 047, 092
 
 ---
 

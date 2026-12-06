@@ -1,9 +1,9 @@
 # Game Theory
 
-**8 parts · 91 lessons**
+**8 parts · 94 lessons**
 
 <!-- progress -->
-**Published: 91 / 91 lessons**
+**Published: 91 / 94 lessons**
 <!-- /progress -->
 
 ---
@@ -25,7 +25,7 @@ Each lesson is built around a single concept and a single guiding question.
 | V | Information, Signaling & Beliefs | 048–058 | 11 |
 | VI | Bargaining, Conflict & Collective Action | 059–070 | 12 |
 | VII | Behavioral & Evolutionary Game Theory | 071–082 | 12 |
-| VIII | Game Theory in Everyday Life | 083–091 | 9 |
+| VIII | Game Theory in Business and Everyday Life | 083–094 | 12 |
 
 ---
 
@@ -46,4 +46,4 @@ Each lesson is built around a single concept and a single guiding question.
 
 ---
 
-**Master Curriculum v2.0** — restructured from v1.0 (101 → 91 lessons)
+**Master Curriculum v2.1** — restructured from v1.0 (101 → 91 lessons); v2.1 adds three business lessons (089–091) to Part VIII

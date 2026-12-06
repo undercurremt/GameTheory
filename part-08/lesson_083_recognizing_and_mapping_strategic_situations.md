@@ -2,7 +2,7 @@
 
 **Основна концепция:** Разпознаване и описване на стратегически ситуации  
 **Предпоставки:** Lessons 002 — Strategic Interaction and Interdependence, 003 — Actions and Strategies, 004 — Outcomes and Preferences, 005 — Utility, Payoffs and Incentives, 006 — Rationality, 007 — Knowledge, Beliefs and Expectations, 008 — Common Knowledge, 009 — Rules and Game Structure, 010 — Classification of Games, 011 — Models, Assumptions and Explanation, 017 — Nash Equilibrium  
-**Напречни връзки:** Lessons 084, 090
+**Напречни връзки:** Lessons 084, 093
 
 ---
 

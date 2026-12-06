@@ -1,11 +1,11 @@
-# Course curriculum — Game Theory Master Curriculum v2.0 (restructured from v1.0: 101 -> 91 lessons, 15 merges, 5 new).
+# Course curriculum — Game Theory Master Curriculum v2.1 (v2.0 restructured v1.0: 101 -> 91 lessons; v2.1 adds 3 business lessons 089–091 in Part VIII, old 089–091 -> 092–094).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
 # `v1` lists the v1.0 lesson numbers each lesson was built from (empty = new lesson).
 # Edit here, then run: python tools/build.py   (sidebar and part pages are regenerated from this)
 
 course: Game Theory
-version: '2.0'
-goal: Задълбочено разбиране на стратегическото взаимодействие, човешкото поведение и приложението на теорията на игрите в ежедневния живот.
+version: '2.1'
+goal: Задълбочено разбиране на стратегическото взаимодействие, човешкото поведение и приложението на теорията на игрите в бизнеса и в ежедневния живот.
 parts:
 - number: 1
   roman: I
@@ -177,7 +177,7 @@ parts:
     related:
     - '071'
     - 084
-    - 090
+    - 093
     v1:
     - '014'
 - number: 2
@@ -1088,7 +1088,7 @@ parts:
     - '077'
     related:
     - 068
-    - 090
+    - 093
     v1:
     - 086
   - id: 080
@@ -1126,12 +1126,12 @@ parts:
     - 080
     related:
     - '047'
-    - 089
+    - 092
     v1:
     - 089
 - number: 8
   roman: VIII
-  title: Game Theory in Everyday Life
+  title: Game Theory in Business and Everyday Life
   lessons:
   - id: 083
     title: Recognizing and Mapping Strategic Situations
@@ -1151,7 +1151,7 @@ parts:
     - '017'
     related:
     - 084
-    - 090
+    - 093
     v1:
     - 090
     - 091
@@ -1169,7 +1169,7 @@ parts:
     - '051'
     - 083
     related:
-    - 090
+    - 093
     v1:
     - 092
   - id: 085
@@ -1185,7 +1185,7 @@ parts:
     - '070'
     - 083
     related:
-    - 089
+    - 092
     v1:
     - 093
     - 094
@@ -1209,7 +1209,7 @@ parts:
     - 083
     related:
     - 088
-    - 090
+    - 093
     v1:
     - 095
     - 096
@@ -1244,6 +1244,59 @@ parts:
     v1:
     - 098
   - id: 089
+    title: Strategic Partnerships and Alliances
+    concept: Партньорства и съюзи между фирми
+    question: Как фирмите изграждат и поддържат сътрудничество, когато всяка има и собствен интерес?
+    prerequisites:
+    - '021'
+    - '040'
+    - '042'
+    - '043'
+    - '047'
+    - '057'
+    - '063'
+    - '070'
+    - 083
+    related:
+    - 085
+    - 086
+    - '090'
+    v1: []
+  - id: '090'
+    title: Business Negotiation
+    concept: Бизнес преговори
+    question: Как се подготвяме и водим преговори с доставчици, клиенти и партньори, когато залогът е голям?
+    prerequisites:
+    - '053'
+    - '054'
+    - 058
+    - 059
+    - '060'
+    - '061'
+    - '062'
+    - 083
+    related:
+    - 087
+    - '091'
+    v1: []
+  - id: '091'
+    title: Commercial Conflict and Escalation
+    concept: Търговски конфликти
+    question: Как възникват ценови войни, търговски спорове и съдебни битки — и как се излиза от тях?
+    prerequisites:
+    - '019'
+    - '022'
+    - '033'
+    - '034'
+    - '044'
+    - '065'
+    - '066'
+    - 083
+    related:
+    - 088
+    - 089
+    v1: []
+  - id: 092
     title: Networks and Social Interdependence
     concept: Социални мрежи
     question: Как социалната мрежа влияе върху индивидуалните решения?
@@ -1256,10 +1309,10 @@ parts:
     - 082
     related:
     - 085
-    - 090
+    - 093
     v1:
     - 099
-  - id: 090
+  - id: 093
     title: Ethics and Limits of Strategic Thinking
     concept: Етика и ограничения
     question: Кога стратегическото мислене помага и кога става подвеждащо?
@@ -1271,13 +1324,13 @@ parts:
     - 083
     related:
     - 086
-    - 091
+    - 094
     v1:
     - '100'
-  - id: 091
+  - id: 094
     title: Integrated Strategic Analysis
     concept: Комплексен анализ
-    question: Как интегрираме наученото в сложна житейска ситуация?
+    question: Как интегрираме наученото в сложна житейска или бизнес ситуация?
     prerequisites:
     - 083
     - 084
@@ -1286,7 +1339,10 @@ parts:
     - 087
     - 088
     - 089
-    - 090
+    - '090'
+    - '091'
+    - 092
+    - 093
     related:
     - Всички части
     v1:

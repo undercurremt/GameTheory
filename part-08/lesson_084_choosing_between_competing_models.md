@@ -2,7 +2,7 @@
 
 **Основна концепция:** Избор между модели  
 **Предпоставки:** Lessons 017 — Nash Equilibrium, 019 — Prisoner's Dilemma, 020 — Coordination Games, 021 — Stag Hunt, 032 — Subgame Perfect Equilibrium, 040 — Repeated Prisoner's Dilemma, 051 — Bayesian Games and Bayesian Nash Equilibrium, 083 — Recognizing and Mapping Strategic Situations  
-**Напречни връзки:** Lesson 090
+**Напречни връзки:** Lesson 093
 
 ---
 

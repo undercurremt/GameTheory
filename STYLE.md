@@ -41,6 +41,10 @@ Intro paragraph: what we know from the previous lesson, what this one adds.
   partnerships, internal politics). Players are firms with plain names (Алфа, Бета, Гама) or roles (доставчик,
   купувач, регулатор, борд). **No household or leisure scenes** — no flatmates, chores, dinners, cinema, dates.
   Classic abstract games (Matching Pennies, горе/долу) are fine when the point is the structure itself.
+  **Exception — the family and everyday lessons (086–088):** family and everyday life is an important domain the author
+  wants covered, so those lessons use family examples. They stay serious: care for ageing parents and how siblings
+  share it, inheritance and family property or a family business, big decisions in a couple (moving, whose career,
+  money), parenting rules and threats that must be carried out. Still no trivial chores.
   Real cases are welcome when accurate, dated and sourced.
 - **Tables: only payoff matrices, and only when the argument needs the numbers** (usually one, at most two per lesson).
   No comparison, summary or single-player tables — use prose or a short list instead.

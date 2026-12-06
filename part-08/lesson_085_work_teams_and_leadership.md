@@ -2,7 +2,7 @@
 
 **Основна концепция:** Работа, екипи и стимули  
 **Предпоставки:** Lessons 037 — Endogenous Game Structure, 040 — Repeated Prisoner's Dilemma, 042 — Reputation, 067 — Public Goods and Free-Riding, 069 — Mechanism Design, 070 — Institutions and Enforcement, 083 — Recognizing and Mapping Strategic Situations  
-**Напречни връзки:** Lesson 089
+**Напречни връзки:** Lesson 092
 
 ---
 
