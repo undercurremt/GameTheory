@@ -39,7 +39,8 @@ Intro paragraph: what we know from the previous lesson, what this one adds.
 - **Examples are serious and strategic** (author's request, Dec 2026): business and competition (prices, market entry,
   standards, capacity, auctions, cartels) and negotiations and corporate decisions (suppliers, contracts, budgets,
   partnerships, internal politics). Players are firms with plain names (Алфа, Бета, Гама) or roles (доставчик,
-  купувач, регулатор, борд). **No household or leisure scenes** — no flatmates, chores, dinners, cinema, dates.
+  купувач, регулатор, борд). Individual people in a corporate role (two managers, a negotiator) may have first names
+  (Ана, Борис). **No household or leisure scenes** — no flatmates, chores, dinners, cinema, dates.
   Classic abstract games (Matching Pennies, горе/долу) are fine when the point is the structure itself.
   **Exception — the family and everyday lessons (086–088):** family and everyday life is an important domain the author
   wants covered, so those lessons use family examples. They stay serious: care for ageing parents and how siblings
