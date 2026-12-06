@@ -353,6 +353,18 @@ window.BOOK_PAGES = [
   "label": "088 Conflict De-escalation and Repair"
  },
  {
+  "file": "part-08/lesson_089_strategic_partnerships_and_alliances.md",
+  "label": "089 Strategic Partnerships and Alliances"
+ },
+ {
+  "file": "part-08/lesson_090_business_negotiation.md",
+  "label": "090 Business Negotiation"
+ },
+ {
+  "file": "part-08/lesson_091_commercial_conflict_and_escalation.md",
+  "label": "091 Commercial Conflict and Escalation"
+ },
+ {
   "file": "part-08/lesson_092_networks_and_social_interdependence.md",
   "label": "092 Networks and Social Interdependence"
  },

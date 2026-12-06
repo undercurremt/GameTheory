@@ -3,7 +3,7 @@
 **8 parts · 94 lessons**
 
 <!-- progress -->
-**Published: 91 / 94 lessons**
+**Published: 94 / 94 lessons**
 <!-- /progress -->
 
 ---
