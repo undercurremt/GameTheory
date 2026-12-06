@@ -93,7 +93,7 @@
 
 В повторените игри неперфектната информация има една особено трудна форма. В Lesson 045 срещнахме два случая, без да ги назоваваме.
 
-При **публично наблюдение** (public monitoring) двамата виждат един и същ сигнал, макар и шумен. Картелът на Green и Porter вижда цената и **всички** знаят кога цената е паднала под прага. Затова всички знаят и кога започва наказанието и кога свършва. Двамата споделят една обща история, по която да координират поведението си.
+При **публично наблюдение** (public monitoring) всички виждат един и същ сигнал, макар и шумен. Картелът на Green и Porter вижда цената и **всички** знаят кога цената е паднала под прага. Затова всички знаят и кога започва наказанието и кога свършва. Двете фирми споделят една обща история, по която да координират поведението си.
 
 При **частно наблюдение** (private monitoring) всеки вижда свой сигнал. Борис вижда, че частта на фирмата на Ана е пристигнала късно, а Ана не знае какво е видял той. Ако следващата седмица Борис я накаже, Ана вижда неговото D и не знае дали е наказание за нещо, което той е видял, грешка или измама. Ако тя отвърне, Борис пък не знае на какво отвръща. Двамата вече не знаят в каква фаза са.
 
@@ -148,7 +148,7 @@
 </details>
 
 <details>
-<summary><b>5.</b> Защо при частно наблюдение е по-трудно да се поддържа сътрудничество, отколкото при общо?</summary>
+<summary><b>5.</b> Защо при частно наблюдение е по-трудно да се поддържа сътрудничество, отколкото при публично?</summary>
 
 Защото играчите вече не споделят обща история. Никой не знае със сигурност дали другият е видял лош сигнал и дали наказанието му е отговор на нещо, затова не могат да се разберат кога започва и кога свършва наказанието.
 
@@ -166,6 +166,8 @@
 
 - Harsanyi, J. C. (1967). Games with Incomplete Information Played by "Bayesian" Players, I–III. Part I. The Basic Model. *Management Science*, 14(3), 159–182. https://doi.org/10.1287/mnsc.14.3.159
 - Harsanyi, J. C. (1968). Games with Incomplete Information Played by "Bayesian" Players, I–III. Part II. Bayesian Equilibrium Points. *Management Science*, 14(5), 320–334. https://doi.org/10.1287/mnsc.14.5.320
+- Harsanyi, J. C. (1968). Games with Incomplete Information Played by "Bayesian" Players, I–III. Part III. The Basic Probability Distribution of the Game. *Management Science*, 14(7), 486–502. https://doi.org/10.1287/mnsc.14.7.486
+- Green, E. J., & Porter, R. H. (1984). Noncooperative Collusion under Imperfect Price Information. *Econometrica*, 52(1), 87–100. https://doi.org/10.2307/1911462
 - Osborne, M. J., & Rubinstein, A. (1994). *A Course in Game Theory*. MIT Press, §§2.6, 6.1, 11.1. https://www.economics.utoronto.ca/osborne/cgt/TOC.html
 - Osborne, M. J. (2004). *An Introduction to Game Theory*. Oxford University Press, гл. 9–10.
 - Gibbons, R. (1992). *Game Theory for Applied Economists*. Princeton University Press, §§2.4, 3.1.
